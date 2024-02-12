@@ -1,0 +1,5 @@
+La aplicación de gestión de citas para consultorios médicos es una herramienta diseñada para simplificar y organizar el proceso de programación y seguimiento de citas médicas. Con esta aplicación, los consultorios pueden registrar fácilmente a sus doctores y pacientes, crear citas con fecha y hora específicas, y relacionar cada cita con el médico y el paciente correspondientes.
+
+Esta aplicación ofrece una solución eficiente para manejar la información crucial de los doctores, pacientes y citas, asegurando que la programación y coordinación de las consultas médicas se realicen de manera ordenada y precisa. Además, cuenta con un sistema de control de acceso mediante administradores, lo que garantiza la seguridad y privacidad de los datos sensibles de los pacientes.
+
+Al utilizar un archivo CSV para almacenar los datos, la aplicación se vuelve fácilmente portable y permite una fácil integración con otros sistemas. Su diseño orientado a objetos y su estructura modular proporcionan flexibilidad y escalabilidad, lo que facilita futuras expansiones y mejoras en la funcionalidad.
